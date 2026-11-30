@@ -1,3 +1,6 @@
+title: on "Artificial Intelligence"
+date: 2026-11-30
+
 I have been thinking quite a lot about AI lately. Probably most people have, at least most people that encounter it in their daily lives. With regards to AI I hold a paradoxical position. On one hand I am an [AI Luddite](https://en.wikipedia.org/wiki/Luddites), but on the other hand I can see the benefits of AI, particularly LLMs, on tasks like programming.
 
 ## The Good(ish?)
