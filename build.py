@@ -56,6 +56,7 @@ def make_blog_index(posts):
     blog_out = site_dir / "blog" 
     blog_out.mkdir(parents=True, exist_ok=True)
     (blog_out / "index.html").write_text(render(blog_body, "Blog"), encoding="utf-8")
+    (site_dir / "index.html").write_text(render(blog_body, "faxoam.net"), encoding="utf-8")
 
 def make_settings():
     shutil.copytree(stat_dir, site_dir / "static")

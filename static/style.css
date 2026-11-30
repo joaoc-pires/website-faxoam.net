@@ -1,19 +1,90 @@
 @font-face {
     font-family: "JetBrains Mono";
-    src: url("static/fonts/JetBrainsMono-Medium.woff2") format("woff2");
+    src: url("/static/fonts/JetBrainsMono-Medium.woff2") format("woff2");
     font-weight: 500;
     font-display: swap;
 }
-:root { 
-    --bg:#000; 
-    --fg: #efe5c0; 
+
+:root {
+    --bg: #000;
+    --fg: #efe5c0;
 }
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 body {
     background: var(--bg);
     color: var(--fg);
     font-family: "JetBrains Mono", monospace;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0 16px;
+    overflow-wrap: anywhere;
 }
+
+.page {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 16px 0;
+}
+
 a {
     color: var(--fg);
     text-decoration: underline;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin: 1.2em 0 0.5em;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin: 1.5em 0 0.5em;
+}
+
+hr {
+    border: 0;
+    border-top: 1px dashed var(--fg);
+    margin: 1.5em 0;
+}
+
+.site-name {
+    font-size: 1.2rem;
+    margin: 0.5em 0 0;
+}
+
+.nav {
+    margin: 0.5em 0 0;
+}
+
+.date {
+    margin: 0 0 1em;
+}
+
+footer {
+    font-size: 0.9rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.avatar {
+    float: left;
+    width: 96px;
+    margin: 0 16px 8px 0;
+    border: 1px solid var(--fg);
+    image-rendering: pixelated;
+}
+
+pre {
+    overflow-x: auto;
+    border: 1px dashed var(--fg);
+    padding: 8px;
 }
