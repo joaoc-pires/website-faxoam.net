@@ -8,6 +8,7 @@
 :root {
     --bg: #000;
     --fg: #efe5c0;
+    --muted: #a89984;
 }
 
 html {
@@ -72,6 +73,15 @@ hr {
 
 footer {
     font-size: 0.9rem;
+}
+
+header,
+footer {
+    color: var(--muted);
+}
+
+header a {
+    color: var(--muted);
 }
 
 img {
