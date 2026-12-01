@@ -35,6 +35,13 @@ def make_about():
     about_dir.mkdir(parents=True, exist_ok=True)
     (about_dir / "index.html").write_text(render(body, meta["title"][0]), encoding="utf-8")
 
+def make_links():
+    html, meta = convert(cont_dir / "links.md")
+    body = page_temp.replace("{{ title }}", meta["title"][0]).replace("{{ content }}", html)
+    links_dir = site_dir / "links"
+    links_dir.mkdir(parents=True, exist_ok=True)
+    (links_dir / "index.html").write_text(render(body, meta["title"][0]), encoding="utf-8")
+
 def make_blog_posts():
     posts = []
     for file in blog_dir.glob("*.md"):
@@ -68,6 +75,7 @@ def make_settings():
 
 clear_directories()
 make_about()
+make_links()
 
 posts = make_blog_posts()
 posts.sort(key=lambda p: p["date"], reverse=True)
