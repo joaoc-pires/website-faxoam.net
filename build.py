@@ -1,3 +1,4 @@
+import re
 import shutil
 from pathlib import Path
 import markdown
@@ -45,13 +46,15 @@ def make_blog_posts():
         post_dir = site_dir / "blog" / slug
         post_dir.mkdir(parents=True, exist_ok=True)
         (post_dir / "index.html").write_text(render(body, title), encoding="utf-8")
-        posts.append({"title": title, "date": date, "slug": slug, "html": html})
+        match = re.search(r"<p>.*?</p>", html, re.DOTALL)
+        excerpt = match.group(0) if match else html
+        posts.append({"title": title, "date": date, "slug": slug, "html": html, "excerpt": excerpt})
     return posts
 
 def make_blog_index(posts):
     all_html = ""
     for post in posts:
-        all_html += f'<h2><a href="/blog/{post["slug"]}/">{post["title"]}</a></h2><p>{post["date"]}</p>{post["html"]}'
+        all_html += f'<h2><a href="/blog/{post["slug"]}/">{post["title"]}</a></h2><p>{post["date"]}</p>{post["excerpt"]}<p class="read-more"><a href="/blog/{post["slug"]}/">read more</a></p>'
     blog_body = blog_temp.replace("{{ content }}", all_html)
     blog_out = site_dir / "blog" 
     blog_out.mkdir(parents=True, exist_ok=True)

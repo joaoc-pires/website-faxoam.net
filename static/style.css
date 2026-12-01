@@ -66,6 +66,10 @@ hr {
     margin: 0 0 1em;
 }
 
+.read-more {
+    text-align: right;
+}
+
 footer {
     font-size: 0.9rem;
 }
