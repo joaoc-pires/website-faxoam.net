@@ -99,6 +99,23 @@ img {
     image-rendering: pixelated;
 }
 
+.places {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.places p {
+    display: contents;
+    margin: 0;
+}
+
+.places img {
+    width: 88px;
+    height: 31px;
+}
+
 pre {
     overflow-x: auto;
     border: 1px dashed var(--fg);

@@ -19,7 +19,7 @@ def render(body, title):
     return result
 
 def convert(path):
-    md = markdown.Markdown(extensions=["meta", "fenced_code", "tables"])
+    md = markdown.Markdown(extensions=["meta", "fenced_code", "tables", "md_in_html"])
     html = md.convert(Path(path).read_text(encoding="utf-8"))
     return (html, md.Meta)
 
