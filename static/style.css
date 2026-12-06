@@ -58,6 +58,7 @@ hr {
 .site-name {
     font-size: 1.2rem;
     margin: 0.5em 0 0;
+    color: var(--fg);
 }
 
 .nav {
