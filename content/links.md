@@ -1,5 +1,19 @@
 title: Links
 
+### Link to this website
+
+Feel free to link to this website. You can use the button bellow. [Best practice it to self host it](https://bmh.neocities.org/how2/buttons), but it should be ok if you want to hotlink as well.
+
+<div class="places center" markdown="1">
+
+[![faxoam](/static/img/buttons/faxoam-88x31.png)](https://faxoam.net/)
+
+</div>
+
+```HTML
+<a href="https://faxoam.net/" target="_blank"><img src="https://faxoam.net/static/img/buttons/faxoam-88x31.png" alt="faxoam"></a>
+```
+
 # Places
 
 <div class="places center" markdown="1">
@@ -14,7 +28,7 @@ title: Links
 
 [![Lady of the Isles](/static/img/buttons/ladyisabel-button.png)](https://ladyisabel0052.neocities.org/)
 
-[![Schmookey's World](https://schmookey.xyz/assets/images/schmookey-88x31.gif)](https://schmookey.xyz/)
+[![Schmookey's World](/static/img/buttons/schmookey-88x31.gif)](https://schmookey.xyz/)
 
 </div>
 
