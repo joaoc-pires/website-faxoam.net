@@ -32,9 +32,7 @@ def clear_directories():
 def make_about():
     html, meta = convert(cont_dir / "about.md")
     body = page_temp.replace("{{ title }}", meta["title"][0]).replace("{{ content }}", html)
-    about_dir = site_dir / "about"
-    about_dir.mkdir(parents=True, exist_ok=True)
-    (about_dir / "index.html").write_text(render(body, meta["title"][0]), encoding="utf-8")
+    (site_dir / "index.html").write_text(render(body, meta["title"][0]), encoding="utf-8")
 
 def make_404():
     html, meta = convert(cont_dir / "404.md")
@@ -58,7 +56,6 @@ def make_blog_posts():
         body = post_temp.replace("{{ title }}", title).replace("{{ date }}", date).replace("{{ content }}", html)
         post_dir = site_dir / "blog" / slug
         post_dir.mkdir(parents=True, exist_ok=True)
-        (post_dir / "index.html").write_text(render(body, title), encoding="utf-8")
         match = re.search(r"<p>.*?</p>", html, re.DOTALL)
         excerpt = match.group(0) if match else html
         posts.append({"title": title, "date": date, "slug": slug, "html": html, "excerpt": excerpt})
@@ -72,7 +69,6 @@ def make_blog_index(posts):
     blog_out = site_dir / "blog" 
     blog_out.mkdir(parents=True, exist_ok=True)
     (blog_out / "index.html").write_text(render(blog_body, "Blog"), encoding="utf-8")
-    (site_dir / "index.html").write_text(render(blog_body, "faxoam.net"), encoding="utf-8")
 
 def make_settings():
     shutil.copytree(stat_dir, site_dir / "static")
