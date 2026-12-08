@@ -14,6 +14,8 @@ title: Links
 
 [![Lady of the Isles](/static/img/buttons/ladyisabel-button.png)](https://ladyisabel0052.neocities.org/)
 
+[![Schmookey's World](https://schmookey.xyz/assets/images/schmookey-88x31.gif)](https://schmookey.xyz/)
+
 </div>
 
 # Links
