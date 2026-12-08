@@ -1,8 +1,8 @@
-title: About me
+title: about me
 
 <img class="avatar" src="/static/img/avatar-lowfi.png" alt="Pixelated avatar">
 
-# About me
+# about me
 
 Hello there!
 

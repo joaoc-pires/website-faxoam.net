@@ -1,6 +1,6 @@
 title: Links
 
-### Link to this website
+### link to this website
 
 Feel free to link to this website. You can use the button bellow. [Best practice it to self host it](https://bmh.neocities.org/how2/buttons), but it should be ok if you want to hotlink as well.
 
@@ -14,7 +14,7 @@ Feel free to link to this website. You can use the button bellow. [Best practice
 <a href="https://faxoam.net/" target="_blank"><img src="https://faxoam.net/static/img/buttons/faxoam-88x31.png" alt="faxoam"></a>
 ```
 
-# Places
+# places
 
 <div class="places center" markdown="1">
 
@@ -32,6 +32,6 @@ Feel free to link to this website. You can use the button bellow. [Best practice
 
 </div>
 
-# Links
+# links
 
 - [Cyberspace](https://cyberspace.online)
