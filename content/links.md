@@ -16,6 +16,8 @@ Feel free to link to this website. You can use the button bellow. [Best practice
 
 # places
 
+This is a list websites and/or tools I find cool.
+
 <div class="places center" markdown="1">
 
 [![32-bit Cafe](/static/img/buttons/32b-pcb.png)](https://32bit.cafe/)
