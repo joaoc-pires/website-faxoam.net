@@ -35,6 +35,13 @@ def make_about():
     about_dir.mkdir(parents=True, exist_ok=True)
     (about_dir / "index.html").write_text(render(body, meta["title"][0]), encoding="utf-8")
 
+def make_404():
+    html, meta = convert(cont_dir / "404.md")
+    body = page_temp.replace("{{ title }}", meta["title"][0]).replace("{{ content }}", html)
+    about_dir = site_dir / "404"
+    about_dir.mkdir(parents=True, exist_ok=True)
+    (about_dir / "index.html").write_text(render(body, meta["title"][0]), encoding="utf-8")
+
 def make_links():
     html, meta = convert(cont_dir / "links.md")
     body = page_temp.replace("{{ title }}", meta["title"][0]).replace("{{ content }}", html)
@@ -76,6 +83,7 @@ def make_settings():
 clear_directories()
 make_about()
 make_links()
+make_404()
 
 posts = make_blog_posts()
 posts.sort(key=lambda p: p["date"], reverse=True)
