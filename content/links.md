@@ -2,7 +2,7 @@ title: Links
 
 # Places
 
-<div class="places" markdown="1">
+<div class="places center" markdown="1">
 
 [![32-bit Cafe](/static/img/buttons/32b-pcb.png)](https://32bit.cafe/)
 
