@@ -39,3 +39,11 @@ This is a list websites and/or tools I find cool.
 # links
 
 - [Cyberspace](https://cyberspace.online)
+
+# web rings
+
+<div id='euroring'>
+    <script type="text/javascript" src="https://euroring.neocities.org/scripts/onionring-variables.js"></script>
+    <script type="text/javascript" src="https://euroring.neocities.org/scripts/euroring_button.js"></script>
+</div>
+    

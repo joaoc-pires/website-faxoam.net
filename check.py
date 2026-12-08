@@ -5,13 +5,17 @@ from pathlib import Path
 SITE = Path("site")
 problems = []
 
+# The only external host allowed to load scripts or images: the webring widget.
+ALLOWED = ("https://euroring.neocities.org/",)
+
 for page in SITE.rglob("*.html"):
     for number, line in enumerate(page.read_text(encoding="utf-8").splitlines(), start=1):
-        if re.search(r"<script", line, re.IGNORECASE):
-            problems.append(f"{page}:{number}: <script> tag found")
+        if re.search(r"<script", line, re.IGNORECASE) and not re.search(r'<script[^>]*\ssrc="', line, re.IGNORECASE):
+            problems.append(f"{page}:{number}: inline <script> found")
         # Plain <a href> links are allowed; only resources that load on page view are checked.
-        if re.search(r'src="(https?:)?//', line, re.IGNORECASE):
-            problems.append(f"{page}:{number}: external image or media URL found")
+        for url in re.findall(r'\ssrc="((?:https?:)?//[^"]*)"', line, re.IGNORECASE):
+            if not url.startswith(ALLOWED):
+                problems.append(f"{page}:{number}: external script or image URL found: {url}")
         if re.search(r"<link", line, re.IGNORECASE) and re.search(r'href="(https?:)?//', line, re.IGNORECASE):
             problems.append(f"{page}:{number}: external stylesheet or icon URL found")
 
