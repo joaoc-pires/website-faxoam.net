@@ -8,6 +8,12 @@ title: Links
 
 [![Moxie Moshpit](/static/img/buttons/mm05.png)](https://moxiemoshpit.com)
 
+[![Dudutrys](/static/img/buttons/223_button.png)](https://dudutrys.neocities.org)
+
+[![Sergio](/static/img/buttons/sep_badge.png)](https://sergioedup.com)
+
+[![Lady of the Isles](/static/img/buttons/ladyisabel-button.png)](https://ladyisabel0052.neocities.org/)
+
 </div>
 
 # Links
