@@ -1,4 +1,4 @@
-title: reading notes on "The Social Contract"
+title: reading notes on "Meditations"
 date: 2023-02-25
 
 I've read this book because I was on a personal journey to understand Stoicism, both in relation to 'cognitive behaviour therapy', as well as politics. It come in handy when it was a mandatory reading during my bachelor's. It has also led me down the rabit whole of classical and modern stoicism, to the point where I now consider myself a stoic: a student of the stoa.
