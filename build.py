@@ -64,8 +64,11 @@ def make_blog_posts():
 
 def make_blog_index(posts):
     all_html = ""
+    tabs = "            "
     for post in posts:
-        all_html += f'<h2><a href="/blog/{post["slug"]}/">{post["title"]}</a></h2><p>{post["date"]}</p>{post["excerpt"]}<p class="read-more"><a href="/blog/{post["slug"]}/">read more</a></p>'
+        all_html += f'{tabs}<h2><a href="/blog/{post["slug"]}/">{post["title"]}</a></h2><p>{post["date"]}</p>{post["excerpt"]}<p class="read-more"><a href="/blog/{post["slug"]}/">read more</a></p>'
+        if post != posts[-1]:
+            all_html += f'\n{tabs}<hr>\n'
     blog_body = blog_temp.replace("{{ content }}", all_html)
     blog_out = site_dir / "blog" 
     blog_out.mkdir(parents=True, exist_ok=True)
